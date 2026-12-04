@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>顺达影视_顺达影视在线观看网站_顺达影视线上看高清</title>
+<meta name="description" content="顺达影视官方网站是专注影视内容在线观看的品牌平台，提供原创影视内容、高清片库、创作者社区与企业动态，顺达影视持续为观众打造值得信赖的观影内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f7a5a'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23f4d35e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green-900:#123f31;
+  --green-700:#1f7a5a;
+  --green-500:#3aa07a;
+  --earth-300:#d9c9a8;
+  --earth-100:#f2ece0;
+  --cream:#fbf8f2;
+  --ink:#20261f;
+  --muted:#5d6a5f;
+  --gold:#e0a83c;
+  --line:rgba(31,122,90,.18);
+  --shadow:0 10px 30px rgba(18,63,49,.10);
+  --sticky:118px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--cream);line-height:1.75;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.2px}
+p{margin:0 0 1em}
+.eyebrow{font-size:12px;letter-spacing:.28em;color:var(--green-700);font-weight:700;text-transform:uppercase}
+section{scroll-margin-top:var(--sticky)}
+/* ---- top stack ---- */
+.topstack{position:sticky;top:0;z-index:80}
+.notice{
+  background:var(--green-900);color:#e8f3ec;font-size:13px;
+}
+.notice .wrap{display:flex;align-items:center;gap:14px;padding:8px 0;overflow:hidden}
+.notice .tag{flex:0 0 auto;background:var(--gold);color:#2b1d00;font-weight:800;padding:1px 9px;border-radius:20px;font-size:11px;letter-spacing:.1em}
+.notice .msg{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice .msg strong{color:#fff}
+.notice .more{margin-left:auto;flex:0 0 auto;color:#bfe3d1;border-bottom:1px dashed #6ba98f}
+header.site{
+  background:rgba(251,248,242,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.hd{display:flex;align-items:center;gap:22px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand .logo{width:38px;height:38px;border-radius:11px;background:var(--green-700);display:grid;place-items:center;color:#f4d35e;font-weight:900}
+.brand b{font-size:19px;letter-spacing:1px;color:var(--green-900)}
+.brand small{display:block;font-size:10px;letter-spacing:.28em;color:var(--muted);font-weight:600}
+nav.main{display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{padding:7px 12px;border-radius:8px;font-size:14.5px;font-weight:600;color:#2c352d}
+nav.main a:hover{background:var(--earth-100);color:var(--green-700)}
+.searchbox{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;min-width:250px}
+.searchbox input{border:0;outline:0;font-size:14px;width:100%;background:transparent;color:var(--ink)}
+.searchbox button{border:0;background:var(--green-700);color:#fff;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700}
+.searchbox button:hover{background:var(--green-500)}
+.burger{display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px;font-size:16px}
+.searchhint{font-size:12.5px;color:var(--green-700);margin-top:6px;min-height:18px}
+/* ---- hero ---- */
+.hero{padding:46px 0 30px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:42px;align-items:center}
+.hero h1{font-size:clamp(30px,4.2vw,48px);color:var(--green-900);margin-bottom:14px}
+.hero h1 em{font-style:normal;color:var(--green-500)}
+.hero .lead{font-size:16.5px;color:var(--muted);max-width:56ch}
+.keyline{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.keyline span{font-size:12.5px;font-weight:700;color:var(--green-900);background:var(--earth-100);border:1px solid var(--line);padding:3px 11px;border-radius:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:7px;border-radius:10px;padding:11px 20px;font-weight:700;font-size:14.5px;border:1px solid transparent;transition:.18s}
+.btn.primary{background:var(--green-700);color:#fff;box-shadow:var(--shadow)}
+.btn.primary:hover{background:var(--green-900);transform:translateY(-2px)}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--green-900)}
+.btn.ghost:hover{border-color:var(--green-500);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.stat b{display:block;font-size:23px;color:var(--green-700);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .ph{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual .badge{position:absolute;left:-10px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 15px;box-shadow:var(--shadow);font-size:13px;font-weight:700;color:var(--green-900)}
+.hero-visual .badge i{font-style:normal;color:var(--gold)}
+/* ---- section shell ---- */
+.sec{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sec-head h2{font-size:clamp(22px,2.6vw,30px);color:var(--green-900)}
+.sec-head p{color:var(--muted);font-size:14.5px;margin:0}
+.sec-head .line{flex:1;height:1px;background:var(--line);min-width:40px}
+.alt{background:var(--earth-100)}
+/* ---- about / keyword analysis ---- */
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:38px;align-items:start}
+.about-grid .txt h2{margin-bottom:14px}
+.kbody h3{font-size:17.5px;color:var(--green-700);margin:22px 0 8px}
+.kbody p{color:#38423a;font-size:15px}
+.sidecard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.sidecard h3{font-size:16px;color:var(--green-900);margin-bottom:12px}
+.sidecard ul{list-style:none;margin:0;padding:0;font-size:14px;color:#3d473f}
+.sidecard li{padding:7px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px}
+.sidecard li:last-child{border-bottom:0}
+.sidecard li b{color:var(--green-700);flex:0 0 auto}
+/* ---- focus / videos ---- */
+.focus{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;margin-bottom:30px}
+.focus .big{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.focus .big .cap{padding:18px 20px 20px}
+.focus .big h3{font-size:20px;color:var(--green-900);margin:8px 0 8px}
+.focus .big p{font-size:14.2px;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted);align-items:center}
+.meta .who{font-weight:700;color:var(--green-700)}
+.vlist{display:grid;gap:12px}
+.vitem{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;display:grid;grid-template-columns:46px 1fr;gap:14px;transition:.18s}
+.vitem:hover{transform:translateX(3px);border-color:var(--green-500)}
+.vitem .idx{width:46px;height:46px;border-radius:11px;background:var(--earth-100);color:var(--green-700);display:grid;place-items:center;font-weight:900;font-size:17px}
+.vitem h4{font-size:15.5px;color:var(--green-900);margin-bottom:4px}
+.vitem p{font-size:13.2px;color:var(--muted);margin:0 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:11.5px;color:var(--green-700);background:#eaf5ef;border-radius:20px;padding:1px 9px;font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 11px;font-size:12.5px;color:#3d473f;display:inline-flex;gap:5px;align-items:center;transition:.15s}
+.act:hover{border-color:var(--green-500);color:var(--green-700)}
+.act.on{background:var(--green-700);color:#fff;border-color:var(--green-700)}
+.act.on svg{fill:#fff}
+/* ---- video grid 2 col for more items ---- */
+.v2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.v2 .vitem{grid-template-columns:1fr}
+.v2 .vitem .idx{width:100%;height:8px;border-radius:6px}
+/* ---- topics / features ---- */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic .body{padding:18px}
+.topic .state{font-size:11.5px;font-weight:800;color:#8a5b00;background:#fdf0d2;border-radius:20px;padding:2px 10px;display:inline-block;margin-bottom:9px}
+.topic h3{font-size:17px;color:var(--green-900);margin-bottom:7px}
+.topic p{font-size:13.4px;color:var(--muted);margin-bottom:10px}
+.topic ol{margin:0;padding-left:18px;font-size:13.2px;color:#3d473f}
+.topic ol li{margin-bottom:4px}
+/* ---- authors ---- */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;grid-template-columns:60px 1fr;gap:15px;transition:.18s}
+.author:hover{border-color:var(--green-500);box-shadow:var(--shadow)}
+.avatar{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:21px;color:#fff}
+.author h3{font-size:16.5px;color:var(--green-900);margin-bottom:2px}
+.author .role{font-size:12.5px;color:var(--green-700);font-weight:700;margin-bottom:6px}
+.author p{font-size:13.2px;color:var(--muted);margin-bottom:8px}
+.author .nums{display:flex;gap:14px;font-size:12.5px;color:var(--muted)}
+.author .nums b{color:var(--green-900)}
+.author .link{font-size:12.5px;color:var(--green-700);font-weight:700;border-bottom:1px dashed var(--green-500);margin-top:6px;display:inline-block;background:none;border-top:0;border-left:0;border-right:0;padding:0}
+/* ---- reviews ---- */
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.review{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.review .stars{color:var(--gold);font-size:13px;letter-spacing:2px}
+.review p{font-size:13.8px;color:#3a443c;margin:7px 0 9px}
+.review .from{font-size:12.5px;color:var(--muted)}
+.review .from b{color:var(--green-900)}
+/* ---- news + faq ---- */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.newslist{display:grid;gap:12px}
+.news{background:#fff;border:1px solid var(--line);border-left:4px solid var(--green-500);border-radius:10px;padding:13px 16px}
+.news time{font-size:12px;color:var(--green-700);font-weight:700;letter-spacing:.4px}
+.news h3{font-size:15px;color:var(--green-900);margin:3px 0 4px}
+.news p{font-size:13.2px;color:var(--muted);margin:0}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:700;font-size:14.5px;color:var(--green-900);padding:13px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--green-500);font-weight:900}
+details[open] summary::after{content:"–"}
+details p{font-size:13.6px;color:var(--muted);margin:0 0 14px;padding-right:8px}
+/* ---- partners ---- */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:16px;text-align:center;font-weight:700;font-size:14px;color:var(--green-900)}
+.partner small{display:block;font-weight:500;font-size:11.5px;color:var(--muted);margin-top:3px}
+/* ---- footer ---- */
+footer.site{background:var(--green-900);color:#cfe5d8;padding:46px 0 22px;margin-top:10px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer.site h4{color:#fff;font-size:14.5px;margin-bottom:12px;letter-spacing:.5px}
+footer.site p{font-size:13px;color:#a9c8b9;margin:0 0 10px}
+footer.site a{display:block;font-size:13px;color:#bfdccd;padding:3px 0}
+footer.site a:hover{color:var(--gold)}
+.fbottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:12.5px;color:#9dbdae}
+/* ---- toast & modal & top ---- */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--green-900);color:#fff;padding:10px 20px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(12,26,20,.55);display:none;place-items:center;padding:18px;z-index:150}
+.modal.open{display:grid}
+.modal .box{background:var(--cream);border-radius:18px;padding:24px;width:min(480px,94vw);box-shadow:0 30px 70px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{font-size:18px;color:var(--green-900);margin-bottom:12px}
+.modal label{display:block;font-size:13px;font-weight:700;color:var(--green-700);margin:12px 0 5px}
+.modal input,.modal textarea,.modal select{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 12px;font-family:inherit;font-size:14px;background:#fff;color:var(--ink);outline:none}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--green-500)}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+#totop{position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--green-700);color:#fff;font-size:19px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:120}
+#totop.show{opacity:1;pointer-events:auto}
+/* ---- responsive ---- */
+@media (max-width:1020px){
+  .hero .grid,.about-grid,.focus,.two{grid-template-columns:1fr}
+  .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  nav.main{display:none;order:9;width:100%;padding:8px 0}
+  nav.main.open{display:flex}
+  .burger{display:block}
+  .hd{flex-wrap:wrap;gap:12px}
+  .searchbox{order:8;width:100%;margin-left:0;min-width:0}
+  .authors,.reviews,.v2{grid-template-columns:1fr}
+  .topics{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .hero{padding-top:30px}
+  .sidecard{margin-top:6px}
+  :root{--sticky:150px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topstack">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="msg"><strong>顺达影视「冬映季」专题上线</strong>：新增 46 部精品短片，创作者投稿通道同步开放，报名截至 12 月 20 日。</span>
+      <a class="more" href="#news">查看更新</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap hd">
+      <a class="brand" href="#top">
+        <span class="logo">顺</span>
+        <span><b>顺达影视</b><small>SHUNDA FILM</small></span>
+      </a>
+      <nav class="main" id="nav">
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="展开导航">☰</button>
+      <div class="searchbox">
+        <input id="q" type="search" placeholder="搜索影片、创作者、专题" aria-label="站内搜索">
+        <button id="qbtn">搜索</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <p class="eyebrow">顺达影视官方网站 · 官方平台</p>
+        <h1>顺达影视：一个值得信赖的<em>在线观看网站</em>与影视内容生态</h1>
+        <p class="lead">作为持续运营的影视品牌官网，顺达影视在线观看网站汇聚原创短片、纪录片、人物访谈与城市影像，以高清正版内容和专业运营，为观众与创作者搭建真实、温暖的观影社区。</p>
+        <div class="keyline">
+          <span>原创正版</span><span>高清在线观看</span><span>创作者社区</span><span>精品内容</span><span>企业级运营</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#videos">进入片库 ▶</a>
+          <a class="btn ghost" href="#authors">认识创作者</a>
+          <button class="btn ghost" id="submitOpen">我要投稿</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1286">0</b><span>在线精品影片</span></div>
+          <div class="stat"><b data-count="342">0</b><span>签约原创创作者</span></div>
+          <div class="stat"><b data-count="98">0</b><span>% 用户口碑好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="ph">
+          <svg viewBox="0 0 640 460" role="img" aria-label="顺达影视官网首屏主视觉：夜色放映厅的大银幕与观众席剪影" style="width:100%;height:auto;display:block">
+            <defs>
+              <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#123f31"/><stop offset="1" stop-color="#2c6b52"/>
+              </linearGradient>
+              <linearGradient id="hscreen" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f4d35e"/><stop offset="1" stop-color="#e0a83c"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="460" fill="url(#hsky)"/>
+            <circle cx="512" cy="86" r="46" fill="none" stroke="#8fd3b4" stroke-width="2" opacity=".55"/>
+            <circle cx="512" cy="86" r="26" fill="#8fd3b4" opacity=".35"/>
+            <rect x="70" y="118" width="500" height="212" rx="10" fill="#0c2a21"/>
+            <rect x="88" y="136" width="464" height="176" rx="6" fill="url(#hscreen)" opacity=".92"/>
+            <path d="M286 190l76 34-76 34z" fill="#123f31"/>
+            <g fill="#0c2a21">
+              <rect x="60" y="330" width="520" height="16" rx="8"/>
+            </g>
+            <g fill="#08201a" opacity=".85">
+              <circle cx="130" cy="392" r="24"/><circle cx="210" cy="404" r="20"/>
+              <circle cx="300" cy="396" r="26"/><circle cx="392" cy="406" r="21"/>
+              <circle cx="482" cy="392" r="24"/><circle cx="556" cy="404" r="19"/>
+            </g>
+            <g stroke="#8fd3b4" stroke-width="1.5" opacity=".5" fill="none">
+              <path d="M70 108h500"/><path d="M70 340h500"/>
+            </g>
+          </svg>
+        </div>
+        <div class="badge"><i>●</i> 正在热映：《山城的十二个清晨》</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / KEYWORD ANALYSIS -->
+  <section class="sec" id="about" style="padding-top:14px">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于顺达影视：品牌、平台与内容生态</h2>
+        <span class="line"></span>
+        <p>对企业官网与在线观看网站的一次完整说明</p>
+      </div>
+      <div class="about-grid">
+        <div class="txt">
+          <h2 style="font-size:21px;color:var(--green-900);margin-bottom:12px">顺达影视企业简介</h2>
+          <p>顺达影视成立于 2016 年，是一家以在线观看为核心业务的影视品牌企业，官方网站提供高清片库、原创短片、纪录片与人物访谈等多类型内容。平台坚持正版授权与原创扶持双线并行，设有创作者社区、内容审核与品质评审机制，并持续运营「冬映季」「城市练习生」等企划项目。企业以用户至上为原则，深耕影视垂直领域，通过专业编排与多元内容生态，让每一次点击都看得见真实的创作力量。</p>
+          <div class="kbody">
+            <h3>顺达影视在线观看网站是什么</h3>
+            <p>顺达影视在线观看网站是企业自主运营的官方影视平台，它并非简单的聚合页，而是以自建片库、官方发布与创作者投稿为核心的内容阵地。网站按「影片—专题—创作者」三层结构组织内容：影片页提供简介、标签、时长与在线观看入口；专题页聚合主题化片单；创作者页则展示其作品脉络与更新节奏。用户可以在官网内通过搜索、标签与榜单筛选内容，也可收藏、点赞与留言，形成持续的社区反馈，这种结构让在线观看从一次性行为变成可回访的长期习惯。</p>
+            <h3>在线观看体验与高清正版保障</h3>
+            <p>在播放体验上，顺达影视官网统一采用自适应清晰度与多码率切换，弱网环境自动降级，保证在线观看的连续性；画质上优先提供高清与超清选项，并对老片源进行逐帧修复，减少噪点与抖动。所有内容均通过版权登记与片源校验，正版授权片段在页面上标注来源与授权范围，原创作品则保留创作者署名与投稿编号。平台还提供章节索引、倍速与字幕开关等常用功能，配合「连续观看」记录，方便观众按自己的节奏追更，也便于企业客户在合规前提下做内容引用与授权合作。</p>
+            <h3>创作者社区如何持续运营</h3>
+            <p>顺达影视的创作者社区采用「签约+开放投稿」双通道：签约创作者获得选题共创、拍摄支持与流量推荐；开放投稿则面向所有注册用户，设有明确的投稿规范、审核周期与反馈机制。每季度平台会发布创作主题，例如城市观察、手作记录与家庭影像，并组织线上评审与观众投票，优质作品进入官网首页推荐位。社区还提供脚本灵感、剪辑思路与标题建议等实用工具，帮助新人完成从灵感到成片的全过程。这种持续运营让内容生态保持更新频率，也让品牌与用户之间形成稳定的信任关系。</p>
+            <h3>品牌口碑与行业影响力</h3>
+            <p>多年深耕让顺达影视在影视垂直领域积累了稳定口碑，官网公开内容更新日志与审核标准，接受用户监督与反馈。企业定期发布年度片单与创作者报告，参与公益影像计划，把镜头交给社区与普通人的生活现场。对合作方而言，平台提供品牌定制短片、专题共建与内容分发等合作方式，强调真实表达与品质优先。可以说，顺达影视在线观看网站既是观众的用户首选入口，也是创作者值得信赖的发布平台，行业影响力来自一部部具体作品，而非空洞口号。</p>
+          </div>
+        </div>
+        <aside class="sidecard">
+          <h3>平台速览</h3>
+          <ul>
+            <li><b>定位</b><span>影视品牌官方网站 · 在线观看平台</span></li>
+            <li><b>内容</b><span>原创短片 / 纪录片 / 访谈 / 城市影像</span></li>
+            <li><b>更新</b><span>每周三、周六官方发布新片单</span></li>
+            <li><b>画质</b><span>高清 · 超清 · 多码率自适应</span></li>
+            <li><b>社区</b><span>投稿、评审、投票与创作者沙龙</span></li>
+            <li><b>合作</b><span>品牌定制、专题共建、内容授权</span></li>
+          </ul>
+          <div style="margin-top:16px">
+            <svg viewBox="0 0 360 200" role="img" aria-label="顺达影视品牌速览插图：胶片格与播放符号组成的图形" style="width:100%;height:auto;border-radius:12px">
+              <rect width="360" height="200" fill="#eaf5ef"/>
+              <g fill="#1f7a5a" opacity=".9">
+                <rect x="26" y="26" width="76" height="52" rx="6"/>
+                <rect x="112" y="26" width="76" height="52" rx="6"/>
+                <rect x="198" y="26" width="76" height="52" rx="6"/>
+                <rect x="284" y="26" width="50" height="52" rx="6"/>
+              </g>
+              <g fill="#f2ece0">
+                <rect x="26" y="122" width="76" height="52" rx="6"/>
+                <rect x="112" y="122" width="76" height="52" rx="6"/>
+                <rect x="198" y="122" width="136" height="52" rx="6"/>
+              </g>
+              <path d="M158 148l28 13-28 13z" fill="#1f7a5a"/>
+              <circle cx="309" cy="148" r="16" fill="none" stroke="#e0a83c" stroke-width="5"/>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="sec alt" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选视频 · 顺达影视在线观看片库</h2>
+        <span class="line"></span>
+        <p>重点推荐 2 部 + 文字索引 4 条，持续更新</p>
+      </div>
+
+      <div class="focus">
+        <article class="big">
+          <svg viewBox="0 0 640 360" role="img" aria-label="《山城的十二个清晨》封面：薄雾中的山城阶梯与早市灯光" style="width:100%;height:auto;display:block">
+            <defs>
+              <linearGradient id="v1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#b9d6e8"/><stop offset="1" stop-color="#e7eef2"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#v1)"/>
+            <g fill="#6f8b93" opacity=".55">
+              <rect x="20" y="150" width="90" height="180"/><rect x="120" y="120" width="70" height="210"/>
+              <rect x="200" y="170" width="60" height="160"/><rect x="500" y="140" width="80" height="190"/>
+            </g>
+            <path d="M0 300h640v60H0z" fill="#3f5a53" opacity=".7"/>
+            <g fill="#f4d35e">
+              <circle cx="300" cy="236" r="7"/><circle cx="336" cy="256" r="5"/><circle cx="270" cy="262" r="5"/>
+            </g>
+            <g stroke="#2d4b45" stroke-width="3" fill="none" opacity=".75">
+              <path d="M250 300l60-60 40 30 50-70"/>
+            </g>
+            <g fill="#fbf8f2" opacity=".85">
+              <rect x="330" y="120" width="120" height="8" rx="4"/>
+              <rect x="330" y="138" width="86" height="8" rx="4"/>
+            </g>
+            <circle cx="470" cy="252" r="30" fill="#1f7a5a"/>
+            <path d="M460 238l26 14-26 14z" fill="#f4d35e"/>
+          </svg>
+          <div class="cap">
+            <div class="meta"><span class="who">山城影像社</span><span>纪录片 · 24 分钟</span><span>2026-11-28</span></div>
+            <h3>山城的十二个清晨：跟着早市摊主走过阶梯与雾</h3>
+            <p>摄制组连续十二个清晨跟拍同一片街区，从第一锅豆浆到收摊的竹筐，记录山城生活真实的呼吸节奏。这是顺达影视本季「城市探索」企划的重点作品。</p>
+            <div class="tags"><span>城市探索</span><span>在地文化</span><span>日常记录</span></div>
+            <div class="actions">
+              <button class="act like" data-base="1284">♥ <span>1284</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act cmt" data-name="山城的十二个清晨">💬 评论</button>
+              <button class="act share" data-name="山城的十二个清晨">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="big">
+          <svg viewBox="0 0 640 360" role="img" aria-label="《一把竹刀的四十年》封面：工作台上的竹刀、竹篾与手艺人手掌" style="width:100%;height:auto;display:block">
+            <defs>
+              <linearGradient id="v2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f2ece0"/><stop offset="1" stop-color="#d9c9a8"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#v2)"/>
+            <rect x="60" y="230" width="520" height="18" rx="6" fill="#7a5c3a"/>
+            <g stroke="#8a6a42" stroke-width="9" fill="none" stroke-linecap="round">
+              <path d="M150 230c40-70 80-60 118-96"/><path d="M300 230c10-50 50-70 92-84"/>
+            </g>
+            <path d="M420 210l70-46 14 22-70 46z" fill="#4b5b52"/>
+            <rect x="470" y="150" width="12" height="40" rx="5" fill="#2f3a34" transform="rotate(24 476 170)"/>
+            <g fill="#7a5c3a" opacity=".6">
+              <rect x="86" y="60" width="140" height="10" rx="5"/>
+              <rect x="86" y="84" width="96" height="10" rx="5"/>
+            </g>
+            <circle cx="540" cy="80" r="34" fill="#e0a83c" opacity=".7"/>
+          </svg>
+          <div class="cap">
+            <div class="meta"><span class="who">手作频道</span><span>人物访谈 · 18 分钟</span><span>2026-11-20</span></div>
+            <h3>一把竹刀的四十年：老师傅讲竹编、讲耐心与讲收工</h3>
+            <p>镜头停在一张旧工作台上，竹篾、刀痕和手背的纹路一起构成时间的证据。访谈里没有宏大叙事，只有手艺人日复一日的手感与标准。</p>
+            <div class="tags"><span>手作DIY</span><span>人物访谈</span><span>创作幕后</span></div>
+            <div class="actions">
+              <button class="act like" data-base="862">♥ <span>862</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act cmt" data-name="一把竹刀的四十年">💬 评论</button>
+              <button class="act share" data-name="一把竹刀的四十年">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="vlist" id="vlist">
+        <article class="vitem">
+          <div class="idx">01</div>
+          <div>
+            <h4>巷口的手冲咖啡：一个人守店的第八百天</h4>
+            <p>日常记录镜头下的城市小店，从开门的清洁到最后一杯的手写便签，观察一个社区如何被咖啡香串起来。</p>
+            <div class="tags"><span>生活方式</span><span>日常记录</span><span>城市探索</span></div>
+            <div class="meta"><span class="who">慢慢拍</span><span>12:40 · 播放 6.2 万</span></div>
+            <div class="actions">
+              <button class="act like" data-base="402">♥ <span>402</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act cmt" data-name="巷口的手冲咖啡">💬 评论</button>
+              <button class="act share" data-name="巷口的手冲咖啡">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">02</div>
+          <div>
+            <h4>新手剪片的三条动线：先找节奏，再找情绪</h4>
+            <p>教程干货向，拆解素材筛选、卡点与转场，给出可直接套用的工程模板思路，适合刚开始做视频的创作者。</p>
+            <div class="tags"><span>教程干货</span><span>创作幕后</span><span>实用技巧</span></div>
+            <div class="meta"><span class="who">剪辑笔记</span><span>15:20 · 播放 8.9 万</span></div>
+            <div class="actions">
+              <button class="act like" data-base="731">♥ <span>731</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act cmt" data-name="新手剪片的三条动线">💬 评论</button>
+              <button class="act share" data-name="新手剪片的三条动线">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">03</div>
+          <div>
+            <h4>雨天收音指南：三种麦克风在潮湿环境下的实测</h4>
+            <p>深度测评，用同一段雨声分别录制三组设备样本，给出噪声底、抗风与成本取舍的对照结论。</p>
+            <div class="tags"><span>深度测评</span><span>实用技巧</span><span>科技前沿</span></div>
+            <div class="meta"><span class="who">声场实验</span><span>10:05 · 播放 4.1 万</span></div>
+            <div class="actions">
+              <button class="act like" data-base="318">♥ <span>318</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act cmt" data-name="雨天收音指南">💬 评论</button>
+              <button class="act share" data-name="雨天收音指南">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="vitem">
+          <div class="idx">04</div>
+          <div>
+            <h4>从社区到银幕：顺达影视创作者沙龙的十二年记录</h4>
+            <p>品牌故事向，回访早期参与者，讲述一个影视社区如何保持温度、如何把观众变成创作者。</p>
+            <div class="tags"><span>品牌故事</span><span>人物访谈</span><span>行业观察</span></div>
+            <div class="meta"><span class="who">顺达编辑部</span><span>21:30 · 播放 11.4 万</span></div>
+            <div class="actions">
+              <button class="act like" data-base="1520">♥ <span>1520</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act cmt" data-name="从社区到银幕">💬 评论</button>
+              <button class="act share" data-name="从社区到银幕">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="searchhint" id="hint"></div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>专题企划 · 顺达影视的精品内容编排</h2>
+        <span class="line"></span>
+        <p>三组持续更新的专题，每季官方发布片单</p>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <svg viewBox="0 0 420 200" role="img" aria-label="冬映季专题封面：雪夜街道与暖光橱窗" style="width:100%;height:auto">
+            <rect width="420" height="200" fill="#1b3a46"/>
+            <g fill="#2c5566"><rect x="24" y="92" width="70" height="108"/><rect x="110" y="64" width="58" height="136"/><rect x="300" y="70" width="96" height="130"/></g>
+            <g fill="#f2c14e"><rect x="130" y="96" width="16" height="18"/><rect x="130" y="126" width="16" height="18"/><rect x="316" y="100" width="18" height="20"/><rect x="348" y="100" width="18" height="20"/></g>
+            <circle cx="210" cy="66" r="24" fill="#e8f1f4" opacity=".9"/>
+            <path d="M0 176h420v24H0z" fill="#0f2830"/>
+            <g fill="#e8f1f4" opacity=".7"><circle cx="60" cy="40" r="3"/><circle cx="150" cy="26" r="2.5"/><circle cx="260" cy="36" r="3"/><circle cx="380" cy="30" r="2.5"/></g>
+          </svg>
+          <div class="body">
+            <span class="state">更新中 · 46 部新片</span>
+            <h3>冬映季：把镜头留给普通人</h3>
+            <p>连续三年的冬季企划，今年聚焦社区、街巷与家庭影像，强调真实与陪伴。</p>
+            <ol>
+              <li>《十二个清晨》城市纪录片</li>
+              <li>《饭桌边》家庭短片合集</li>
+              <li>《雪落之前》创作者联合创作</li>
+            </ol>
+          </div>
+        </article>
+        <article class="topic">
+          <svg viewBox="0 0 420 200" role="img" aria-label="手作记录专题封面：木桌、锤子与散落的图纸" style="width:100%;height:auto">
+            <rect width="420" height="200" fill="#e6d8bf"/>
+            <rect x="0" y="140" width="420" height="60" fill="#c8ab84"/>
+            <path d="M90 140l40-80 16 6-40 80z" fill="#6b5236"/>
+            <rect x="120" y="52" width="46" height="18" rx="4" fill="#43524a" transform="rotate(22 143 61)"/>
+            <g fill="#fbf8f2" stroke="#a98f68"><rect x="220" y="60" width="120" height="70" rx="4"/></g>
+            <g stroke="#c8ab84" stroke-width="2"><path d="M232 78h96M232 92h96M232 106h64"/></g>
+            <circle cx="70" cy="60" r="20" fill="#e0a83c" opacity=".8"/>
+          </svg>
+          <div class="body">
+            <span class="state">连载中 · 第 9 期</span>
+            <h3>手作记录：一件东西的诞生</h3>
+            <p>从选材到收边，每期只讲清一个工序，让欣赏变成可学习的经验。</p>
+            <ol>
+              <li>竹编：劈篾与起底</li>
+              <li>木作：榫卯的松紧</li>
+              <li>陶艺：釉面与火的脾气</li>
+            </ol>
+          </div>
+        </article>
+        <article class="topic">
+          <svg viewBox="0 0 420 200" role="img" aria-label="城市练习生专题封面：地铁站台与奔跑的通勤者" style="width:100%;height:auto">
+            <rect width="420" height="200" fill="#cdd8dc"/>
+            <rect x="0" y="120" width="420" height="80" fill="#8fa3ab"/>
+            <g fill="#5d747d"><rect x="30" y="40" width="60" height="80"/><rect x="330" y="30" width="64" height="90"/></g>
+            <g fill="#31423f">
+              <circle cx="150" cy="96" r="12"/><rect x="142" y="108" width="16" height="42" rx="5"/>
+              <circle cx="196" cy="86" r="11"/><rect x="189" y="97" width="14" height="52" rx="5"/>
+              <circle cx="242" cy="102" r="10"/><rect x="236" y="112" width="13" height="38" rx="5"/>
+            </g>
+            <path d="M120 160h180" stroke="#f4d35e" stroke-width="6"/>
+          </svg>
+          <div class="body">
+            <span class="state">征集中 · 报名开放</span>
+            <h3>城市练习生：记录你的通勤日常</h3>
+            <p>面向所有用户的开放投稿，专拍上下班路上的三分钟，强调创意与真实。</p>
+            <ol>
+              <li>清晨六点的第一班地铁</li>
+              <li>加班的路上看见一家灯还亮的店</li>
+              <li>下班后绕远路走过的那座桥</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORS -->
+  <section class="sec alt" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>创作者矩阵 · 让内容生态持续生长</h2>
+        <span class="line"></span>
+        <p>双列简介，认识顺达影视社区中坚力量</p>
+      </div>
+      <div class="authors" id="authorGrid">
+        <article class="author">
+          <div class="avatar" style="background:#1f7a5a">山</div>
+          <div>
+            <h3>山城影像社</h3>
+            <div class="role">城市纪录片 · 在地文化</div>
+            <p>长期蹲守山城街区，喜欢用长镜头等一个自然发生的瞬间。团队三人，兼任摄影、收音与剪辑，代表作《山城的十二个清晨》，专注把日常拍得不平凡。</p>
+            <div class="nums"><span>作品 <b>38</b></span><span>粉丝 <b>12.4 万</b></span></div>
+            <button class="link authorOpen" data-name="山城影像社" data-info="团队三人，扎根山城，擅长街巷观察与长镜头记录，曾获平台年度纪录片推荐。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#c07a2c">剪</div>
+          <div>
+            <h3>剪辑笔记</h3>
+            <div class="role">教程干货 · 创作幕后</div>
+            <p>把复杂的剪辑流程拆成可以照做的步骤，偏爱节奏清晰的讲解方式。每周更新一期实用技巧，从动线设计到声音层次，帮助新手完成第一支完整短片，擅长把方法讲透。</p>
+            <div class="nums"><span>作品 <b>96</b></span><span>粉丝 <b>23.7 万</b></span></div>
+            <button class="link authorOpen" data-name="剪辑笔记" data-info="前影视后期从业者，现专注创作教程与工程模板分享，主张先理解再操作。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#4a6d8c">慢</div>
+          <div>
+            <h3>慢慢拍</h3>
+            <div class="role">生活方式 · 治愈影像</div>
+            <p>喜欢拍咖啡、书店和散步的路，画面干净，节奏慢。相信平凡的一天也值得被记录，作品多以小店与社区为题材，风格温暖克制，在观众中形成稳定的口碑与长期陪伴感。</p>
+            <div class="nums"><span>作品 <b>54</b></span><span>粉丝 <b>18.1 万</b></span></div>
+            <button class="link authorOpen" data-name="慢慢拍" data-info="独立创作者，擅长日常记录与治愈系影像，主张慢一点也能拍出好故事。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:#8a5b8f">声</div>
+          <div>
+            <h3>声场实验</h3>
+            <div class="role">深度测评 · 科技前沿</div>
+            <p>专注声音与设备，习惯用实测数据说话。作品常以对照实验展开，把降噪、指向性与成本关系讲清楚，为创作者提供可靠的选购参考，也乐于回答观众的设备与录音问题。</p>
+            <div class="nums"><span>作品 <b>41</b></span><span>粉丝 <b>9.6 万</b></span></div>
+            <button class="link authorOpen" data-name="声场实验" data-info="声音工程师出身，专注录音设备实测与音频教程，强调可复现的测试条件。">查看作者档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>用户口碑 · 顺达影视在线观看网站的真实反馈</h2>
+        <span class="line"></span>
+        <p>双列短评，来自不同使用场景的观众</p>
+      </div>
+      <div class="reviews">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>画质和字幕都很稳，纪录片尤其好。晚上在官网看完《十二个清晨》，第二天又翻回去看了一遍早市那段，生活感特别强。</p>
+          <div class="from"><b>林间散步</b> · 观看 3 年</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p>搜索比想象中好用，标签筛选能直接找到同主题的片单。希望收藏夹可以按专题分组，这样整理起来会更方便。</p>
+          <div class="from"><b>阿昼</b> · 收藏 126 部</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>作为投稿创作者，审核反馈写得非常具体，不是一句「未通过」就结束。这一点很难得，也让我愿意继续在平台更新作品。</p>
+          <div class="from"><b>北岸片场</b> · 投稿创作者</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>带爸妈一起看的家庭短片合集，时长合适，内容干净。老片子修复得不错，噪点少了很多，观感明显提升。</p>
+          <div class="from"><b>周末在家</b> · 家庭用户</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★☆☆</div>
+          <p>内容质量整体在线，但热门榜更新频率可以再快一点。有些新片上线两天才出现在首页推荐，容易错过。</p>
+          <div class="from"><b>追更小张</b> · 每日访问</div>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <p>移动端播放流畅，地铁里弱网也能续播。评论区的氛围挺好，讨论作品本身的多，愿意认真写长评。</p>
+          <div class="from"><b>通勤四十分钟</b> · 移动端用户</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS + FAQ -->
+  <section class="sec alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>企业动态与帮助中心</h2>
+        <span class="line"></span>
+        <p>官方发布 · 内容更新 · 常见问题</p>
+      </div>
+      <div class="two">
+        <div>
+          <h3 style="font-size:18px;color:var(--green-900);margin-bottom:14px">企业动态</h3>
+          <div class="newslist">
+            <div class="news">
+              <time>2026-11-30</time>
+              <h3>「冬映季」专题正式上线，新增 46 部精品短片</h3>
+              <p>顺达影视官网同步开放专题页与投稿入口，报名截至 12 月 20 日，优秀作品将进入首页推荐位。</p>
+            </div>
+            <div class="news">
+              <time>2026-11-18</time>
+              <h3>片库画质升级计划完成第三批修复</h3>
+              <p>共修复 82 部早期作品，优化暗部噪点与音轨同步，老片在在线观看时可选择超清模式。</p>
+            </div>
+            <div class="news">
+              <time>2026-11-06</time>
+              <h3>创作者沙龙第十二期在城南举办</h3>
+              <p>主题为「如何拍好三分钟」，现场分享选题、剪辑与收音经验，完整回顾已在官网发布。</p>
+            </div>
+            <div class="news">
+              <time>2026-10-22</time>
+              <h3>平台审核标准公开更新，新增原创声明规范</h3>
+              <p>投稿页同步调整，明确素材授权与署名要求，进一步保障创作者与版权方权益。</p>
+            </div>
+          </div>
+        </div>
+        <div id="faq">
+          <h3 style="font-size:18px;color:var(--green-900);margin-bottom:14px">常见问题</h3>
+          <details>
+            <summary>顺达影视在线观看网站需要注册才能看吗？</summary>
+            <p>大部分公开片单可以直接观看，收藏、评论与投稿需要登录账号。注册后可同步观看记录与收藏夹。</p>
+          </details>
+          <details>
+            <summary>平台的内容是正版授权吗？</summary>
+            <p>所有上线内容均经过版权登记与片源校验，原创作品保留创作者署名与投稿编号，授权信息在影片页可查看。</p>
+          </details>
+          <details>
+            <summary>如何向顺达影视投稿？</summary>
+            <p>在页面底部或首屏点击「我要投稿」，填写作品名称、简介与联系方式即可。审核周期一般为 5 至 7 个工作日。</p>
+          </details>
+          <details>
+            <summary>投稿有主题限制吗？</summary>
+            <p>平台每季度发布创作主题，但不强制限定题材。只要内容真实、画质达标并符合规范，都可以提交评审。</p>
+          </details>
+          <details>
+            <summary>可以下载影片离线观看吗？</summary>
+            <p>部分获得授权的内容支持在移动端离线缓存，具体以影片页的下载按钮状态为准，缓存内容仅限个人观看。</p>
+          </details>
+          <details>
+            <summary>企业合作与内容授权怎么联系？</summary>
+            <p>可通过官网底部合作邮箱提交需求，注明合作类型、使用场景与时间范围，会有专人对接。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="sec" id="partners">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>合作品牌与伙伴</h2>
+        <span class="line"></span>
+        <p>共同维护内容品质与社区活力</p>
+      </div>
+      <div class="partners">
+        <div class="partner">云栖影像<small>联合出品</small></div>
+        <div class="partner">城南书店<small>线下放映合作</small></div>
+        <div class="partner">野径户外<small>专题共建</small></div>
+        <div class="partner">慢火咖啡<small>社区活动支持</small></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="margin-bottom:12px">
+          <span class="logo" style="background:#2c6b52">顺</span>
+          <span><b style="color:#fff">顺达影视</b><small style="color:#9dbdae">SHUNDA FILM</small></span>
+        </div>
+        <p>顺达影视官方网站，专注在线观看与原创影视内容，持续运营的创作者社区，值得信赖的影视品牌平台。</p>
+        <p>合作邮箱：partner@shunda-film.example</p>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <a href="#videos">精选视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#about">品牌介绍</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#partners">合作品牌</a>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <a href="#" id="submitOpen2">我要投稿</a>
+        <a href="#topics">参与专题</a>
+        <a href="#faq">投稿规范</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2016–2026 顺达影视 版权所有 · 持续运营中</span>
+      <span>顺达影视在线观看网站 · 官方发布 · 正版高清</span>
+      <span>备案号：示例备案 00000000 号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal" id="modal">
+  <div class="box" id="modalBox"></div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.textContent=open?'✕':'☰';
+    burger.setAttribute('aria-label',open?'收起导航':'展开导航');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=760){
+      nav.classList.remove('open');burger.textContent='☰';
+    }
+  });
+
+  /* search */
+  var q=document.getElementById('q'),hint=document.getElementById('hint');
+  var pool=[
+    '山城影像社 · 城市纪录片','剪辑笔记 · 教程干货','慢慢拍 · 生活方式影像',
+    '声场实验 · 深度测评','冬映季专题 · 46 部新片','城市练习生 · 投稿征集',
+    '山城的十二个清晨','一把竹刀的四十年','雨天收音指南','手作记录专题'
+  ];
+  function doSearch(){
+    var v=q.value.trim();
+    if(!v){hint.textContent='请输入影片、创作者或专题名称，例如「城市」「剪辑」「冬映季」。';return;}
+    var hit=pool.filter(function(p){return p.indexOf(v)>-1;});
+    if(hit.length){
+      hint.textContent='为你找到 '+hit.length+' 条相关内容：'+hit.slice(0,3).join('；')+'。可继续输入更具体的关键词。';
+    }else{
+      hint.textContent='暂未匹配到「'+v+'」的直接结果，试试「城市」「教程」「测评」或「冬映季」。';
+    }
+  }
+  document.getElementById('qbtn').addEventListener('click',doSearch);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* likes & favs */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.act.like');
+    if(like){
+      var span=like.querySelector('span');
+      var base=parseInt(like.getAttribute('data-base'),10);
+      var n=parseInt(span.textContent,10);
+      if(!like.classList.contains('on')){
+        like.classList.add('on');span.textContent=n+1;
+      }else{
+        like.classList.remove('on');span.textContent=n;
+      }
+      return;
+    }
+    var fav=e.target.closest('.act.fav');
+    if(fav){
+      fav.classList.toggle('on');
+      fav.textContent=fav.classList.contains('on')?'★ 已收藏':'☆ 收藏';
+      toast(fav.classList.contains('on')?'已加入收藏夹':'已取消收藏');
+      return;
+    }
+    var share=e.target.closest('.act.share');
+    if(share){
+      var name=share.getAttribute('data-name');
+      var link='https://shunda-film.example/video/'+Math.abs(name.length*37);
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=link;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');toast('已复制《'+name+'》的分享链接');}
+        catch(err){toast('复制失败，请手动选择链接');}
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){toast('已复制《'+name+'》的分享链接');},fallback);
+      }else{fallback();}
+      return;
+    }
+  });
+
+  /* number count up */
+  var counted=false;
+  function countUp(){
+    if(counted)return;
+    var stats=document.querySelectorAll('[data-count]');
+    if(!stats.length)return;
+    counted=true;
+    stats.forEach(function(el){
+      var target=parseInt(el.getAttribute('data-count'),10),cur=0,step=Math.max(1,Math.round(target/45));
+      var t=setInterval(function(){
+        cur+=step;
+        if(cur>=target){cur=target;clearInterval(t);}
+        el.textContent=cur;
+      },24);
+    });
+  }
+
+  /* modal helpers */
+  var modal=document.getElementById('modal'),box=document.getElementById('modalBox');
+  function openModal(html){
+    box.innerHTML=html;modal.classList.add('open');
+  }
+  function closeModal(){modal.classList.remove('open');box.innerHTML='';}
+  modal.addEventListener('click',function(e){
+    if(e.target===modal||e.target.closest('[data-close]'))closeModal();
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* start watch */
+  document.addEventListener('click',function(e){
+    var w=e.target.closest('.act.watch');
+    if(w){toast('正在为你准备高清片源：'+w.getAttribute('data-name'));}
+  });
+
+  /* comment button */
+  document.addEventListener('click',function(e){
+    var c=e.target.closest('.act.cmt');
+    if(c){
+      var name=c.getAttribute('data-name');
+      openModal('<h3>评论《'+name+'》</h3><label>你的昵称</label><input id="cName" type="text" placeholder="例如：林间散步"><label>评论内容</label><textarea id="cText" rows="4" placeholder="说点什么，聊聊你的观看感受"></textarea><div class="row"><button class="btn ghost" data-close>取消</button><button class="btn primary" id="cSend">发布评论</button></div>');
+      document.getElementById('cSend').addEventListener('click',function(){
+        var n=(document.getElementById('cName').value||'匿名观众').trim();
+        var t=(document.getElementById('cText').value||'').trim();
+        if(!t){toast('评论内容不能为空');return;}
+        closeModal();toast('已发布，感谢 '+n+' 的留言');
+      });
+    }
+  });
+
+  /* author info */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('.authorOpen');
+    if(a){
+      var n=a.getAttribute('data-name'),info=a.getAttribute('data-info');
+      openModal('<h3>'+n+'</h3><p style="font-size:14px;color:var(--muted)">'+info+'</p><p style="font-size:13.5px;color:var(--muted)">擅长领域：'+a.closest('.author').querySelector('.role').textContent+'</p><div class="row"><button class="btn ghost" data-close>关闭</button><button class="btn primary" id="followBtn">关注创作者</button></div>');
+      document.getElementById('followBtn').addEventListener('click',function(){closeModal();toast('已关注 '+n);});
+    }
+  });
+
+  /* submit */
+  var submitTpl='<h3>投稿到顺达影视</h3><p style="font-size:13.5px;color:var(--muted)">请在下方填写投稿信息，我们将在 5 至 7 个工作日内反馈。</p><label>作品名称</label><input id="sTitle" type="text" placeholder="例如：山城的十二个清晨"><label>作品类型</label><select id="sType"><option>原创短片</option><option>纪录片</option><option>人物访谈</option><option>城市影像</option><option>其他</option></select><label>联系方式</label><input id="sMail" type="text" placeholder="邮箱或手机号"><label>作品简介</label><textarea id="sDesc" rows="3" placeholder="简单说明内容与创作背景"></textarea><div class="row"><button class="btn ghost" data-close>取消</button><button class="btn primary" id="sSend">提交报名</button></div>';
+  function openSubmit(){openModal(submitTpl);document.getElementById('sSend').addEventListener('click',function(){
+    var t=document.getElementById('sTitle').value.trim();
+    var m=document.getElementById('sMail').value.trim();
+    if(!t||!m){toast('请填写作品名称与联系方式');return;}
+    closeModal();toast('投稿已提交，感谢参与，我们会尽快联系你');
+  });}
+  document.getElementById('submitOpen').addEventListener('click',openSubmit);
+  document.getElementById('submitOpen2').addEventListener('click',function(e){e.preventDefault();openSubmit();});
+
+  /* back to top */
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600){totop.classList.add('show');}else{totop.classList.remove('show');}
+    if(window.scrollY>260)countUp();
+  },{passive:true});
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  if(window.scrollY>260){countUp();}
+})();
+</script>
+</body>
+  </html>
